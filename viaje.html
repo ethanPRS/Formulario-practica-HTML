@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registro de Viaje Escolar</title>
+        <link rel="stylesheet" href="/estilo.css"> 
+
+    </head>
+    <body>
+        <section title="Tabla">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th colspan="2">Registro de Viaje Escolar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!--Nombre del alumno-->
+                    <tr>
+                        <td>Nombre del Alumno</td>
+                        <td>
+                            <input type="text"
+                            id="nombreAlumno"
+                            name="nombreAlumno"
+                            placeholder="Escribe tu nombre..."
+                            minlength="3"
+                            maxlength="20"
+                            required>
+                        </td>
+                    </tr>
+                    <!--Grado Escolar-->
+                    <tr>
+                        <td>Grado Escolar</td>
+                        <td>
+                            <input type="number"
+                            id="grado"
+                            name="grado"
+                            placeholder="1"
+                            min="1"
+                            max="12"
+                            required>
+                        </td>
+                    </tr>
+                    <!--Correo del Tutor-->
+                    <tr>
+                        <td>Correo del Tutor</td>
+                        <td>
+                            <input type="email"
+                            id="email"
+                            name="email"
+                            placeholder="ejemplo@correo.com"
+                            required>
+                        </td>
+                    </tr>
+                    <!--Destino del Viaje-->
+                    <tr>
+                        <td>Destino del Viaje</td>
+                        <td>
+                            <input type="radio"
+                            id="destino"
+                            name="destino"
+                            
+                            >  
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Comida Incluida</td>
+                    </tr>
+                    <tr>
+                        <td>Actividades</td>
+                    </tr>
+                    <tr>
+                        <td>Fecha de Salida</td>
+                    </tr>
+    
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>
+                            <button>Enviar</button>
+                            <button>Resetear</button>
+                        </td>
+                    </tr>
+                </tfoot>
+
+            </table>
+        </section>
+    
+    </body>
+
+</html>
